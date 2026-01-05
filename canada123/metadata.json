@@ -1,0 +1,7 @@
+{
+  "name": "Canada Visa Panel - Applicant Management",
+  "description": "A professional portal for tracking visa applications, managing applicant details, photos, and fee statuses inspired by official embassy systems.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
